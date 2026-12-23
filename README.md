@@ -7,11 +7,18 @@ I work mostly with **C#/.NET, JavaScript, and SQL Server**. One feature I built 
 > `$ git status`<br>
 > Sorry I’ve been quiet on GitHub. Most of my commits go to corporate Git. Even my green squares have employee badges now. XD
 
+Most days, I code with **Emperor Team**, my AI crew. I set the direction, review the code, and decide what ships.
+
+```console
+$ SWARM IT      # build a feature
+$ BIG SWARM IT  # center a div
+```
+
 ### `$ ls ~/projects`
 
 - **[Smart Trash Can with AI](https://adhimf.my.id/projects/smart-trash-can)** — I wrote the Python code that turns YOLOv8s predictions into motor commands on a Raspberry Pi. Our four-bin prototype classified waste correctly in **78 of 90 trials**.
 - **[Portocrafts](https://adhimf.my.id/projects/portocrafts)** — I’m building a CV editor in React and TypeScript. [Try editing a sample CV](https://www.portocrafts.com/#product-preview).
-- **[Daskom Lab](https://github.com/daskomdev/daskomweb)** — I added password resets and a teaching assistant directory for Telkom University students. [See the merged PR](https://github.com/daskomdev/daskomweb/pull/72).
+- **[Daskom Lab](https://github.com/daskomdev/daskomweb)** — I helped build and maintain Telkom University’s programming lab platform with Laravel and Vue.js. [Visit the live site](https://daskomlab.com/).
 
 ### `$ cat stack.txt`
 
