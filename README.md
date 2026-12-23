@@ -1,4 +1,4 @@
-![Adhi · Product Engineer · Software Engineer · Aspiring Principal Engineer](./terminal.svg)
+![SWARM IT — Adhi · Product Engineer · Software Engineer · Aspiring Principal Engineer](./terminal.svg)
 
 **Hey, I’m Adhi 👋** I studied electrical engineering. These days, I lead a team at [BOSNET](https://adhimf.my.id/projects/bosnet) moving warehouse and distribution software from desktop to the web.
 
@@ -22,7 +22,9 @@ $ BIG SWARM IT  # center a div
 
 ### `$ cat stack.txt`
 
-[![C#, .NET, JavaScript, TypeScript, React, Vue, PHP, Laravel, PostgreSQL, Flutter, Python, Raspberry Pi](https://skillicons.dev/icons?i=cs,dotnet,js,ts,react,vue,php,laravel,postgres,flutter,py,raspberrypi&theme=dark)](https://skillicons.dev)
+[![C#, .NET, JavaScript, TypeScript, React, Vue, PHP, Laravel, PostgreSQL, Flutter, Python, Raspberry Pi, Rust, Go](https://skillicons.dev/icons?i=cs,dotnet,js,ts,react,vue,php,laravel,postgres,flutter,py,raspberrypi,rust,go&theme=dark)](https://skillicons.dev)
+
+I plan to learn **Rust** and **Go** with Emperor Team.
 
 💬 Ask me about debugging motors and sensors. I took garbage collection literally.
 
