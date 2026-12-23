@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="940" height="246" viewBox="0 0 940 246" role="img" aria-labelledby="title desc">
   <title id="title">Adhi · Product Engineer · Software Engineer · Aspiring Principal Engineer</title>
-  <desc id="desc">Adhi runs SWARM IT with Emperor Team. A pixel bee flies toward a computer beside a steaming mug at 13:37.</desc>
+  <desc id="desc">Adhi runs SWARM IT. When the command changes to BIG SWARM IT, seven Emperor Team bees fly out of the monitor to join the lead bee.</desc>
   <defs>
     <linearGradient id="bg" x2="1" y2=".25">
       <stop stop-color="#06141e"/><stop offset=".68" stop-color="#0c1d2e"/><stop offset="1" stop-color="#10152c"/>
@@ -27,18 +27,35 @@
     <path id="spark" d="M0-8v16M-8 0h16" stroke-width="4" stroke="currentColor"/>
     <style>
       text{font-family:Consolas,'Liberation Mono','Courier New',monospace}
-      #big{opacity:0}
+      #big,.worker{opacity:0}
       @media (prefers-reduced-motion: no-preference){
-        #cursor{animation:blink 1.12s steps(1,end) 4}
-        #steam{animation:drift 2.2s ease-in-out 2}
-        #big{animation:bonus 4.8s step-end}
-        #swarm{animation:shift 4.8s step-end}
-        #bee{animation:hoverBee 1.2s ease-in-out 4}
+        :root{--cycle:7.2s}
+        #cursor{animation:blink 1.2s step-end infinite}
+        #steam{animation:drift 2.4s ease-in-out infinite}
+        #big{animation:bonus var(--cycle) step-end infinite}
+        #swarm{animation:shift var(--cycle) step-end infinite}
+        #bee{animation:hoverBee 1.2s ease-in-out infinite}
+        .worker{animation:flight var(--cycle) ease-in-out var(--lag) infinite}
+        .worker > g{animation:swoop var(--cycle) ease-in-out var(--lag) infinite}
         @keyframes blink{0%,100%{opacity:1}55%{opacity:0}}
         @keyframes drift{0%,100%{transform:translateY(0);opacity:.85}50%{transform:translateY(-5px);opacity:.35}}
         @keyframes bonus{0%,85%,100%{opacity:0}30%{opacity:1}}
         @keyframes shift{0%,85%,100%{transform:translateX(0)}30%{transform:translateX(4ch)}}
         @keyframes hoverBee{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+        /* BIG runs from 30% to 85%. The last bee returns at 78% + 0.42s. */
+        @keyframes flight{
+          0%,30%,78%,100%{opacity:0;transform:translate(0,0) scale(.16)}
+          33%,75%{opacity:1}
+          44%,65%{transform:translate(var(--x),var(--y)) scale(1)}
+        }
+        @keyframes swoop{
+          30%,44%,64%{transform:translateY(0) scaleX(1)}
+          37%{transform:translateY(var(--arc)) scaleX(1)}
+          50%,60%{transform:translateY(-4px) scaleX(1)}
+          55%{transform:translateY(3px) scaleX(1)}
+          66%,78%{transform:translateY(0) scaleX(-1)}
+          72%{transform:translateY(var(--arc)) scaleX(-1)}
+        }
       }
     </style>
   </defs>
@@ -83,8 +100,8 @@
   <use href="#spark" transform="translate(822 62) scale(.6)" color="#9fd4ff"/>
   <!-- A trail from the cursor to the Emperor Team bee. -->
   <path d="M399 147c22 0 46-32 30-35s-9 30 10 18 17-18 36-18" fill="none" stroke="#e8b867" stroke-width="2.5" stroke-dasharray="4 6" stroke-linecap="round"/>
-  <g id="bee">
-    <g transform="translate(476 83) scale(4)" shape-rendering="crispEdges">
+  <defs>
+    <g id="pixelBee" transform="translate(-7 -6)" shape-rendering="crispEdges">
       <path fill="#051524" d="M1 1h1V0h3v1h1v1h1V1h1V0h3v1h1v3h-1v1h2v1h1v4h-1v1h-2v1H5v-1H3v-1H2V9H1V8H0V7h2V6h1V5h1V4H2V3H1z"/>
       <path fill="#a7eaff" d="M2 1h3v1h1v1h1v2H5V4H4V3H2z"/>
       <path fill="#8eb6ed" d="M8 2h1V1h2v2h-1v1H8z"/>
@@ -93,6 +110,9 @@
       <path fill="#fff1a3" d="M5 5h6v1H5z"/>
       <path fill="#151734" d="M11 7h1v2h-1z"/>
     </g>
+  </defs>
+  <g id="bee">
+    <use href="#pixelBee" transform="translate(504 107) scale(4)"/>
   </g>
   <g shape-rendering="crispEdges">
     <path fill="#030e1d" d="M589 222h278v6H589z"/>
@@ -130,5 +150,29 @@
     <path fill="#735dc3" d="M840 177h9v33h-5v6h-38v-6h34z"/>
     <path fill="#241e46" d="M808 166h34v5h-34z"/>
     <path fill="#413461" d="M814 186h5v-5h5v5h5v-5h5v10h-5v5h-5v5h-5v-5h-5z"/>
+  </g>
+  <!-- Seven teammates launch from the CRT. Offsets are relative to its center. -->
+  <g transform="translate(681 112)">
+    <g class="worker" style="--x:-184px;--y:-51px;--arc:-22px;--lag:0s">
+      <g><use href="#pixelBee" transform="scale(-2.3 2.3)"/></g>
+    </g>
+    <g class="worker" style="--x:175px;--y:-44px;--arc:-25px;--lag:.07s">
+      <g><use href="#pixelBee" transform="scale(2.7)"/></g>
+    </g>
+    <g class="worker" style="--x:-216px;--y:39px;--arc:18px;--lag:.14s">
+      <g><use href="#pixelBee" transform="scale(-2.4 2.4)"/></g>
+    </g>
+    <g class="worker" style="--x:218px;--y:22px;--arc:14px;--lag:.21s">
+      <g><use href="#pixelBee" transform="scale(3)"/></g>
+    </g>
+    <g class="worker" style="--x:-115px;--y:-15px;--arc:-8px;--lag:.28s">
+      <g><use href="#pixelBee" transform="scale(-3 3)"/></g>
+    </g>
+    <g class="worker" style="--x:144px;--y:-8px;--arc:-4px;--lag:.35s">
+      <g><use href="#pixelBee" transform="scale(2.25)"/></g>
+    </g>
+    <g class="worker" style="--x:-120px;--y:51px;--arc:23px;--lag:.42s">
+      <g><use href="#pixelBee" transform="scale(-2.8 2.8)"/></g>
+    </g>
   </g>
 </svg>

@@ -1,8 +1,8 @@
 ![SWARM IT — Adhi · Product Engineer · Software Engineer · Aspiring Principal Engineer](./terminal.svg)
 
-**Hey, I’m Adhi 👋** I studied electrical engineering. These days, I lead a team at [BOSNET](https://adhimf.my.id/projects/bosnet) moving warehouse and distribution software from desktop to the web.
+**Hey, I’m Adhi 👋** I’m a **Lead Software Developer** at [BOSNET](https://adhimf.my.id/projects/bosnet) with a background in electrical engineering. My team builds web and mobile apps for dispatchers and warehouse staff.
 
-I work mostly with **C#/.NET, JavaScript, and SQL Server**. One feature I built lets dispatchers plan several trips for the same truck.
+I design how our apps and backend services work together, mostly using **C#/.NET, JavaScript, and SQL Server**. I built real-time messaging between our distribution and warehouse systems and extended our route planner so dispatchers can assign multiple trips to one vehicle.
 
 > `$ git status`<br>
 > Sorry I’ve been quiet on GitHub. Most of my commits go to corporate Git. Even my green squares have employee badges now. XD
