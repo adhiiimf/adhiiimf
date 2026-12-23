@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="246" viewBox="0 0 940 246" role="img" aria-labelledby="title desc">
+  <title id="title">Adhi · Product Engineer · Software Engineer · Aspiring Principal Engineer</title>
+  <desc id="desc">A whoami prompt, a pixel art computer and a steaming mug at 13:37.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".25">
+      <stop stop-color="#06141e"/><stop offset=".68" stop-color="#0c1d2e"/><stop offset="1" stop-color="#10152c"/>
+    </linearGradient>
+    <linearGradient id="mint" x2="0" y2="1">
+      <stop stop-color="#b5ffe4"/><stop offset=".52" stop-color="#5dffcb"/><stop offset="1" stop-color="#28e2c0"/>
+    </linearGradient>
+    <linearGradient id="crt" x2="0" y2="1">
+      <stop stop-color="#084451"/><stop offset=".7" stop-color="#052534"/><stop offset="1" stop-color="#031927"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#12c9be" stop-opacity=".22"/><stop offset="1" stop-color="#12c9be" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M0 1h2" stroke="#78e3ec" opacity=".2" stroke-width="2"/>
+    </pattern>
+    <pattern id="scan" width="2" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 1h2" stroke="#002232" opacity=".15" stroke-width="1.5"/>
+    </pattern>
+    <path id="letters" fill-rule="evenodd" d="M0 72V18H9V9H18V0H54V9H63V18H72V72H54V54H18V72ZM18 36H54V18H18Z
+      M90 0H144V9H153V18H162V54H153V63H144V72H90ZM108 18V54H135V45H144V27H135V18Z
+      M180 0H198V27H234V0H252V72H234V45H198V72H180Z
+      M270 0H324V18H306V54H324V72H270V54H288V18H270Z"/>
+    <path id="spark" d="M0-8v16M-8 0h16" stroke-width="4" stroke="currentColor"/>
+    <style>
+      text{font-family:Consolas,'Liberation Mono','Courier New',monospace}
+      @media (prefers-reduced-motion: no-preference){
+        #cursor{animation:blink 1.12s steps(1,end) 4}
+        #steam{animation:drift 2.2s ease-in-out 2}
+        @keyframes blink{0%,100%{opacity:1}55%{opacity:0}}
+        @keyframes drift{0%,100%{transform:translateY(0);opacity:.85}50%{transform:translateY(-5px);opacity:.35}}
+      }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="938" height="244" rx="14" fill="url(#bg)" stroke="#2a4258" stroke-width="2"/>
+  <rect x="407" y="40" width="528" height="198" fill="url(#grid)"/>
+  <ellipse cx="691" cy="145" rx="245" ry="101" fill="url(#glow)"/>
+  <path fill="#132336" d="M2 37V15A13 13 0 0 1 15 2H925A13 13 0 0 1 938 15V37Z"/>
+  <path stroke="#29445b" d="M2 37.5H938"/>
+  <circle cx="24" cy="20" r="5.5" fill="#ff7788"/>
+  <circle cx="44" cy="20" r="5.5" fill="#ffcc73"/>
+  <circle cx="64" cy="20" r="5.5" fill="#51efbc"/>
+  <text x="470" y="25" fill="#a2bbd4" font-size="16" text-anchor="middle">~/profile.sh</text>
+  <text x="915" y="25" fill="#9cc3df" font-size="16" text-anchor="end">13:37</text>
+  <text x="36" y="72" font-size="22" font-weight="bold" fill="#e3edff"><tspan fill="#54f5bf">adhiiimf@github</tspan><tspan fill="#94bfff">:~</tspan><tspan fill="#bd9aff">$ </tspan>whoami</text>
+  <g transform="translate(38 89) scale(.92)">
+    <use href="#letters" y="5" fill="#0a716f"/>
+    <use href="#letters" fill="url(#mint)"/>
+    <use href="#letters" fill="url(#scan)"/>
+    <path id="cursor" fill="#b199ff" d="M344 60h34v12h-34z"/>
+  </g>
+  <g font-size="23" font-weight="bold">
+    <text x="36" y="191" fill="#e6f4ff">Product Engineer<tspan fill="#b199ff"> · </tspan>Software Engineer</text>
+    <text x="36" y="224" fill="#64efc4">Aspiring Principal Engineer</text>
+  </g>
+  <g fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#236269">
+      <path d="M514 76h34l31 31h81M474 145h76l25-25h64M588 58l24 24h43M543 209l39-39h62M754 102h70l32-32h35"/>
+      <circle cx="509" cy="76" r="4"/><circle cx="469" cy="145" r="4"/><circle cx="540" cy="212" r="4"/><circle cx="896" cy="70" r="4"/>
+    </g>
+    <g stroke="#454a87">
+      <path d="M556 184h5l36-36h64M791 116h56l25-25h47M815 198h83l19-19"/>
+      <circle cx="551" cy="184" r="4"/><circle cx="917" cy="179" r="4"/>
+    </g>
+  </g>
+  <use href="#spark" x="567" y="64" color="#6df2cc"/>
+  <use href="#spark" x="892" y="141" color="#c1a5ff"/>
+  <use href="#spark" transform="translate(583 183) scale(.65)" color="#c1a5ff"/>
+  <use href="#spark" transform="translate(822 62) scale(.6)" color="#9fd4ff"/>
+  <g shape-rendering="crispEdges">
+    <path fill="#030e1d" d="M589 222h278v6H589z"/>
+    <!-- Computer case, vent slots, and monitor bezel -->
+    <path fill="#071226" d="M630 54h146v5h9v6h7v112h-6v8h-10v14h-18v9H626v-9h-11v-19h-6V65h6v-6h15z"/>
+    <path fill="#5263a4" d="M664 60h108v5h9v6h5v101h-5v6h-10v16H666z"/>
+    <path fill="#899ada" d="M668 60h104v5h9v6H668z"/>
+    <path fill="#2c4271" d="M757 89h6v30h-6zm10 0h6v30h-6zm10 0h5v30h-5zM754 172h27v6h-27z"/>
+    <path fill="#a4c1de" d="M625 60h115v5h8v6h4v101h-6v6H621v-6h-6V71h5v-6h5z"/>
+    <path fill="#d7eeef" d="M625 60h115v5H625v6h-5v91h-5V71h5v-6h5z"/>
+    <path fill="#6681b3" d="M620 168h122V71h10v101h-6v6H621z"/>
+    <path fill="#253d62" d="M631 73h100v5h6v67h-6v5H631v-5h-5V78h5z"/>
+    <path fill="url(#crt)" d="M636 79h90v5h5v55h-5v5h-90v-5h-5V84h5z"/>
+    <path fill="#2f7a85" d="M637 85h21v4h-17v13h-4z"/>
+    <!-- Pixel terminal prompt -->
+    <path fill="#65ffd3" d="M650 99h7v6h7v6h7v8h-7v6h-7v6h-7v-8h7v-6h6v-4h-6v-6h-7zM681 124h29v7h-29z"/>
+    <path fill="url(#scan)" d="M632 84h98v55h-98z"/>
+    <path fill="#29456b" d="M636 156h43v6h-43zm78 0h11v6h-11z"/>
+    <path fill="#56ffd2" d="M715 156h9v5h-9z"/>
+    <path fill="#627fa6" d="M627 179h100v14H627z"/>
+    <path fill="#8ba6cf" d="M621 185h126v11H621z"/>
+    <path fill="#435c92" d="M747 183h24v11h-24z"/>
+    <!-- Mechanical keyboard -->
+    <path fill="#071427" d="M612 194h135v5h6v6h6v6h5v12H587v-12h6v-6h7v-6h12z"/>
+    <path fill="#7089c0" d="M610 199h137v6h6v6h5v7H593v-7h7v-6h10z"/>
+    <path fill="#c0d9ef" d="M610 199h132v6h6v6H600v-6h10z"/>
+    <path stroke="#455a8a" stroke-width="4" stroke-dasharray="8 4" d="M614 203h122m-131 6h44m4 0h43m5 0h39"/>
+    <path fill="#82ffce" d="M735 201h8v5h-8z"/>
+    <!-- Coffee and steam -->
+    <path id="steam" stroke="#a7c8e8" stroke-width="4" fill="none" d="M818 155v-9h-5v-12h5v-8m12 25v-10h5v-10h-5v-11"/>
+    <path fill="#09132b" d="M795 166h60v5h12v5h6v24h-6v5h-12v9h-6v8h-48v-8h-6z"/>
+    <path stroke="#bb9efb" stroke-width="6" fill="none" d="M846 177h16v4h4v14h-4v4h-16z"/>
+    <path fill="#ae90fa" d="M801 171h48v39h-5v6h-38v-6h-5z"/>
+    <path fill="#e1d5ff" d="M801 171h48v5h-42v28h-6z"/>
+    <path fill="#735dc3" d="M840 177h9v33h-5v6h-38v-6h34z"/>
+    <path fill="#241e46" d="M808 166h34v5h-34z"/>
+    <path fill="#413461" d="M814 186h5v-5h5v5h5v-5h5v10h-5v5h-5v5h-5v-5h-5z"/>
+  </g>
+</svg>
