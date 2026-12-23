@@ -2,6 +2,8 @@
 
 **Hey, I’m Adhi 👋** I make [systems talk to each other](https://adhimf.my.id/projects/bosnet).
 
+`FMCG` · `DMS` · `WMS` · `Omnichannel Logistics`
+
 > `$ git status`<br>
 > Sorry I’ve been quiet on GitHub. Most of my commits go to corporate Git. Even my green squares have employee badges now. XD
 
